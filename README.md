@@ -82,13 +82,13 @@ Create a `.env` file in the location expected by the backend. Keep this file pri
 Typical configuration values include:
 
 ```env
-PORT=4003
+PORT=4000
 CLIENT_ORIGIN=http://localhost:5173
 MONGODB_URI=mongodb://127.0.0.1:27017/officecrm
 JWT_SECRET=replace_with_a_long_random_secret_of_at_least_32_characters
 ```
 
-- `PORT` – backend server port. The application has used `4003` as its default.
+- `PORT` – backend server port. The application has used `4000` as its default.
 - `CLIENT_ORIGIN` – allowed frontend origin for cross-origin requests.
 - `MONGODB_URI` – MongoDB connection string. Change this to match your database configuration.
 - `JWT_SECRET` – a strong, private secret used to sign authentication tokens.
@@ -105,7 +105,7 @@ To let other computers on the same network access OfficeCRM:
 4. Open the application from another device using the host computer's LAN IP and configured port, for example:
 
    ```text
-   http://<HOST-PC-IP>:4003
+   http://<HOST-PC-IP>:4000
    ```
 
 Keep the database and backend restricted to trusted networks. Do not expose MongoDB directly to the public internet.
